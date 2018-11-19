@@ -1,7 +1,7 @@
 - Install xampp on Windows or Fedora (Apache+php+mysql)
 - Clone this repository
     + You can just clone it into htdocs (/var/www/html), not officially supported
-    + We recommend making a virtualhost called quiz._example.com_ in folder htdocs/quiz._example.com_ (in case you use Windows) or make a folder in /var/www (if you use Linux)
+    + We recommend making a virtualhost called quiz._example.com_ in folder htdocs/quiz._example.com_ (in case you use Windows) or /var/www (if you use Linux)
       (more info on https://httpd.apache.org/docs/2.4/vhosts/examples.html)
 - edit credentials in _/controlDatabase/dbConnect.php_
 - Go to _/setup_
